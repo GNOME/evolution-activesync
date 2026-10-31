@@ -1,0 +1,309 @@
+# Norwegian Nynorsk translation for evolution-activesync.
+# Copyright (C) 2026 evolution-activesync's COPYRIGHT HOLDER
+# This file is distributed under the same license as the evolution-activesync package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: evolution-activesync master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/evolution-activesync/"
+"issues/\n"
+"POT-Creation-Date: 2026-10-18 18:51+0000\n"
+"PO-Revision-Date: 2026-10-31 16:13+0100\n"
+"Last-Translator: Roy-Magne Mo <rmo@sunnmore.net>\n"
+"Language-Team: Norwegian Nynorsk <nn@li.org>\n"
+"Language: nn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../camel/camel-eas-folder.c:173 ../camel/camel-eas-folder.c:199
+#, c-format
+msgid "Unable to create cache path"
+msgstr "Klarte ikkje opprette mellomlagersti"
+
+#: ../camel/camel-eas-folder.c:209
+#, c-format
+msgid "Failed to move message cache file"
+msgstr "Klarte ikkje flytte meldingsfila i mellomlageret"
+
+#: ../camel/camel-eas-folder.c:447
+#, c-format
+msgid "Could not load summary for %s"
+msgstr "Klarte ikkje laste samandraget for %s"
+
+#: ../camel/camel-eas-folder.c:662
+#, c-format
+msgid "Writing message to mail store not possible in ActiveSync"
+msgstr "Det er ikkje mogleg å skrive meldingar til e-postlageret i ActiveSync"
+
+#: ../camel/camel-eas-folder.c:677
+#, c-format
+msgid "Moving messages not yet implemented"
+msgstr "Flytting av meldingar er ikkje implementert enno"
+
+#: ../camel/camel-eas-provider.c:46
+msgid "Checking for new mail"
+msgstr "Ser etter ny e-post"
+
+#: ../camel/camel-eas-provider.c:48
+msgid "C_heck for new messages in all folders"
+msgstr "S_jå etter nye meldingar i alle mappene"
+
+#: ../camel/camel-eas-provider.c:51
+msgid "Options"
+msgstr "Val"
+
+#: ../camel/camel-eas-provider.c:53
+msgid "_Apply filters to new messages in Inbox on this server"
+msgstr "_Bruk filter på nye meldingar i innboksen på denne tenaren"
+
+#: ../camel/camel-eas-provider.c:55
+msgid "Check new messages for J_unk contents"
+msgstr "Sjå etter nye meldingar for _søppelpost"
+
+#: ../camel/camel-eas-provider.c:57
+msgid "Only check for Junk messages in the IN_BOX folder"
+msgstr "Sjå berre etter søppelpost i mappa _Innboks"
+
+#: ../camel/camel-eas-provider.c:59
+msgid "Automatically synchroni_ze account locally"
+msgstr "Synkroniser kontoen automatisk _lokalt"
+
+#: ../camel/camel-eas-provider.c:67
+msgid "ActiveSync"
+msgstr "ActiveSync"
+
+#: ../camel/camel-eas-provider.c:69
+msgid "For accessing servers using ActiveSync"
+msgstr "For tilgang til tenarar som nyttar ActiveSync"
+
+#: ../camel/camel-eas-provider.c:85
+msgid "Password"
+msgstr "Passord"
+
+#: ../camel/camel-eas-provider.c:87
+msgid ""
+"This option will connect to the ActiveSync server using a plaintext password."
+msgstr ""
+"Dette alternativet koplar til ActiveSync-tenaren med eit passord i "
+"klartekst."
+
+#: ../camel/camel-eas-store.c:135
+#, c-format
+msgid "Session has no storage path"
+msgstr "Økta har ingen lagringssti"
+
+#: ../camel/camel-eas-store.c:175
+#, c-format
+msgid "EAS service has no account UID"
+msgstr "EAS-tenesta har ingen konto-UID"
+
+#: ../camel/camel-eas-store.c:263
+#, c-format
+msgid "No such folder: %s"
+msgstr "Mappa finst ikkje: %s"
+
+#: ../camel/camel-eas-store.c:367
+#, c-format
+msgid "Create folder not possible with ActiveSync"
+msgstr "Det er ikkje mogleg å opprette mapper med ActiveSync"
+
+#: ../camel/camel-eas-store.c:378
+#, c-format
+msgid "Delete folder not possible with ActiveSync"
+msgstr "Det er ikkje mogleg å slette mapper med ActiveSync"
+
+#: ../camel/camel-eas-store.c:391
+#, c-format
+msgid "Rename folder not possible with ActiveSync"
+msgstr "Det er ikkje mogleg å gi mapper nytt namn med ActiveSync"
+
+#: ../camel/camel-eas-store.c:407 ../camel/camel-eas-transport.c:148
+#, c-format
+msgid "ActiveSync server %s"
+msgstr "ActiveSync-tenar %s"
+
+#: ../camel/camel-eas-store.c:410
+#, c-format
+msgid "ActiveSync service for %s on %s"
+msgstr "ActiveSync-teneste for %s på %s"
+
+#: ../camel/camel-eas-store.c:452
+#, c-format
+msgid "You must be working online to complete this operation"
+msgstr "Du må vere på nett for å fullføre denne operasjonen"
+
+#: ../camel/camel-eas-transport.c:151
+#, c-format
+msgid "ActiveSync mail delivery via %s"
+msgstr "ActiveSync-e-postlevering via %s"
+
+#: ../camel/camel-eas-transport.c:194 ../camel/camel-eas-transport.c:275
+#, c-format
+msgid "Failed to create temporary file for sending message"
+msgstr "Klarte ikkje lage ei mellombels fil for sending av meldinga"
+
+#: ../camel/camel-eas-utils.c:547
+#, c-format
+msgid "CreateItem call failed to return ID for new message"
+msgstr "Kallet CreateItem returnerte ikkje ID for den nye meldinga"
+
+#. Add widget.
+#: ../configuration/e-mail-config-eas-backend.c:167
+msgid "Configuration"
+msgstr "Oppsett"
+
+#: ../configuration/e-mail-config-eas-backend.c:186
+msgid "User_name:"
+msgstr "_Brukarnamn:"
+
+#: ../configuration/e-mail-config-eas-backend.c:201
+msgid "_Server URL:"
+msgstr "_Tenar-URL:"
+
+#: ../configuration/e-mail-config-eas-backend.c:216
+msgid "Authentication"
+msgstr "Autentisering"
+
+#: ../configuration/e-mail-config-eas-backend.c:233
+msgid "_Auto Detect"
+msgstr "_Oppdag automatisk"
+
+#: ../eas-daemon/libeas/eas-connection.c:495
+#, c-format
+msgid "Please enter your ActiveSync password for %s"
+msgstr "Skriv inn ActiveSync-passordet ditt for %s"
+
+#: ../eas-daemon/libeas/eas-connection.c:1074
+#, c-format
+msgid "error %d returned from wbxml_conv_xml2wbxml_create"
+msgstr "feil %d returnert frå wbxml_conv_xml2wbxml_create"
+
+#: ../eas-daemon/libeas/eas-connection.c:1106
+#, c-format
+msgid "soup_message_new returned NULL"
+msgstr "soup_message_new returnerte NULL"
+
+#: ../eas-daemon/libeas/eas-connection.c:1178
+#, c-format
+msgid "error %d returned from wbxml_conv_xml2wbxml_run"
+msgstr "feil %d returnert frå wbxml_conv_xml2wbxml_run"
+
+#: ../eas-daemon/libeas/eas-connection.c:1282
+#: ../eas-daemon/libeas/eas-connection.c:1293
+#: ../eas-daemon/libeas/eas-connection.c:2717
+#, c-format
+msgid "HTTP request failed: %d — %s"
+msgstr "HTTP-førespurnaden feila: %d — %s"
+
+#: ../eas-daemon/libeas/eas-connection.c:1315
+#, c-format
+msgid "HTTP response type was not WBXML"
+msgstr "HTTP-svaret var ikkje av typen WBXML"
+
+#: ../eas-daemon/libeas/eas-connection.c:1323
+#, c-format
+msgid "HTTP response type was not MULTIPART"
+msgstr "HTTP-svaret var ikkje av typen MULTIPART"
+
+#: ../eas-daemon/libeas/eas-connection.c:1355
+#, c-format
+msgid "wbxml is NULL!"
+msgstr "wbxml er NULL!"
+
+#: ../eas-daemon/libeas/eas-connection.c:1364
+#, c-format
+msgid "wbxml_len is 0!"
+msgstr "wbxml_len er 0!"
+
+#: ../eas-daemon/libeas/eas-connection.c:1375
+#, c-format
+msgid "Failed to create WBXML to XML converter: %s"
+msgstr "Klarte ikkje lage ein konverterar frå WBXML til XML: %s"
+
+#: ../eas-daemon/libeas/eas-connection.c:1394
+#, c-format
+msgid "Error converting WBXML to XML: %s"
+msgstr "Feil ved konvertering frå WBXML til XML: %s"
+
+#: ../eas-daemon/libeas/eas-connection.c:1513
+#, c-format
+msgid "Status code: %d — Response from server"
+msgstr "Statuskode: %d — svar frå tenaren"
+
+#: ../eas-daemon/libeas/eas-connection.c:1522
+#, c-format
+msgid "Empty autodiscover response"
+msgstr "Tomt autodiscover-svar"
+
+#: ../eas-daemon/libeas/eas-connection.c:1538
+#, c-format
+msgid "Failed to parse autodiscover response XML"
+msgstr "Klarte ikkje tolke XML-svaret frå autodiscover"
+
+#: ../eas-daemon/libeas/eas-connection.c:1547
+#, c-format
+msgid "Failed to find <Autodiscover> element"
+msgstr "Fann ikkje <Autodiscover>-elementet"
+
+#: ../eas-daemon/libeas/eas-connection.c:1558
+#, c-format
+msgid "Failed to find <Response> element"
+msgstr "Fann ikkje <Response>-elementet"
+
+#: ../eas-daemon/libeas/eas-connection.c:1569
+#, c-format
+msgid "Failed to find <Action> element"
+msgstr "Fann ikkje <Action>-elementet"
+
+#: ../eas-daemon/libeas/eas-connection.c:1580
+#, c-format
+msgid "Failed to find <Settings> element"
+msgstr "Fann ikkje <Settings>-elementet"
+
+#: ../eas-daemon/libeas/eas-connection.c:1750
+#, c-format
+msgid "Email is mandatory and must be provided"
+msgstr "E-postadressa er påkravd og må oppgjevast"
+
+#: ../eas-daemon/libeas/eas-connection.c:1760
+#, c-format
+msgid "Failed to extract domain from email address"
+msgstr "Klarte ikkje trekkje ut domene frå e-postadressa"
+
+#: ../eas-daemon/libeas/eas-connection.c:1771
+#, c-format
+msgid "Failed create temp account for autodiscover"
+msgstr "Klarte ikkje opprette ein mellombels konto for autodiscover"
+
+#: ../eas-daemon/libeas/eas-connection.c:1947
+#, c-format
+msgid "An account must be provided."
+msgstr "Ein konto må oppgjevast."
+
+#: ../eas-daemon/libeas/eas-connection.c:1973
+#, c-format
+msgid "A server url and username must be provided."
+msgstr "Ein tenar-URL og eit brukarnamn må oppgjevast."
+
+#: ../eas-daemon/libeas/eas-connection.c:1986
+#, c-format
+msgid "Failed to create folder cache directory %s: %s"
+msgstr "Klarte ikkje opprette mellomlagermappa %s: %s"
+
+#: ../eas-daemon/libeas/eas-connection.c:2144
+#, c-format
+msgid "request was cancelled by user"
+msgstr "førespurnaden vart avbroten av brukaren"
+
+#: ../eas-daemon/libeas/eas-connection.c:2283
+#, c-format
+msgid "Failed to parse XML: %s"
+msgstr "Klarte ikkje tolke XML: %s"
+
+#: ../eas-daemon/libeas/eas-connection.c:2571
+#, c-format
+msgid "Request with id %d not in queue; can’t cancel"
+msgstr "Førespurnaden med id %d finst ikkje i køen, kan ikkje avbrytast"
